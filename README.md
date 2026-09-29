@@ -1,7 +1,9 @@
 # Computational Theory Assessment
 This repository contains my work for the Computational Theory module as part of my BSc in Computing and Software Development.  
 
-The assessment involves investigating and implementing the SHA-256 algorithm from the [**Secure Hash Standard (FIPS 180-4)**](https://csrc.nist.gov/pubs/fips/180-4/upd1/final). The implementation is developed step by step across six problems, covering the data used by SHA-256, its bitwise operations, constants, message padding and parsing, compression function and the complete hash function.
+The assessment involves investigating and implementing the SHA-256 algorithm from the [**Secure Hash Standard (FIPS 180-4)**](https://csrc.nist.gov/pubs/fips/180-4/upd1/final). The implementation is developed step by step across six problems, covering the data used by SHA-256, its bitwise operations, constants, message padding and parsing, compression function and the complete hash function. 
+
+For a general introduction to SHA-256, this [video](https://youtu.be/orIgy2MjqrA?si=iZDWtHPXjTfIvp7Q) gives a useful overview of how the algorithm works.
 
 
 ## Table of Contents
