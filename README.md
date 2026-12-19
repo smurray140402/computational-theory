@@ -44,6 +44,7 @@ You can check the installed versions in the terminal. Python should be 3.12 or l
 python --version
 pip --version
 ```
+On some macOS and Linux systems the commands are `python3` and `pip3`.
 
 ### Step 1: Clone the repository
 ```bash
