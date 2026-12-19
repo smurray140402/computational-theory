@@ -3,7 +3,7 @@ This repository contains my work for the Computational Theory module as part of 
 
 The assessment involves investigating and implementing the SHA-256 algorithm from the [**Secure Hash Standard (FIPS 180-4)**](https://csrc.nist.gov/pubs/fips/180-4/upd1/final). The implementation is developed step by step across six problems, covering the data used by SHA-256, its bitwise operations, constants, message padding and parsing, compression function and the complete hash function. 
 
-For a general introduction to SHA-256, this [video](https://youtu.be/orIgy2MjqrA?si=iZDWtHPXjTfIvp7Q) gives a useful overview of how the algorithm works.
+For a general introduction to SHA-256, this [video](https://youtu.be/orIgy2MjqrA) gives a useful overview of how the algorithm works.
 
 
 ## Table of Contents
@@ -32,7 +32,13 @@ computational-theory/
 ```
 
 ## Setup
-Make sure Python and pip are installed. You can check this in the terminal:  
+
+### Prerequisites
+- Python 3.12 or later ([download here](https://www.python.org/downloads/)), which is needed because the notebook uses f-string syntax that earlier versions do not support.
+- pip, which is included with Python.
+- Git ([download here](https://git-scm.com/downloads)).
+
+You can check the installed versions in the terminal. Python should be 3.12 or later.  
 ```bash
 python --version
 pip --version
@@ -44,12 +50,31 @@ git clone https://github.com/smurray140402/computational-theory.git
 cd computational-theory
 ```
 
-### Step 2: Install the required packages
+### Step 2: Create a virtual environment (optional but recommended)
+This keeps the packages for this project separate from others on the computer. It can be skipped, and the remaining steps work the same way. Create it with the following command.
+```bash
+python -m venv .venv
+```
+Then activate it.
+
+**Windows**
+```bash
+.venv\Scripts\activate
+```
+
+**macOS or Linux**
+```bash
+source .venv/bin/activate
+```
+
+### Step 3: Install the required packages
 ```bash
 pip install -r requirements.txt
 ```
+NumPy is the only package the notebook code itself uses. The others are needed to run it in Jupyter.
 
-### Step 3: Run the notebook
+### Step 4: Run the notebook
 ```bash
 jupyter notebook problems.ipynb
 ```
+Run every cell in order using **Run** then **Run All Cells**. Each cell with tests prints `All tests passed.` when its tests succeed. JupyterLab can be used instead with `jupyter lab problems.ipynb`.
