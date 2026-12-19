@@ -10,6 +10,7 @@ For a general introduction to SHA-256, this [video](https://youtu.be/orIgy2MjqrA
 - [Assessment Problems](#assessment-problems)
 - [Repository Structure](#repository-structure)
 - [Setup](#setup)
+- [References](#references)
 
 ## Assessment Problems
 The notebook is organised into the following problems:
@@ -78,3 +79,10 @@ NumPy is the only package the notebook code itself uses. The others are needed t
 jupyter notebook problems.ipynb
 ```
 Run every cell in order using **Run** then **Run All Cells**. Each cell with tests prints `All tests passed.` when its tests succeed. JupyterLab can be used instead with `jupyter lab problems.ipynb`.
+
+## References
+- [FIPS 180-4, Secure Hash Standard](https://doi.org/10.6028/NIST.FIPS.180-4) - The standard that defines SHA-256 and which the whole implementation follows.
+- [NIST SHA-256 examples](https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/SHA256.pdf) - Published example messages and hashes, used to test the padding, the compression function and the final hash.
+- [Module notes](https://github.com/ianmcloughlin/computational-theory) - Course material that the padding and prime number work builds on.
+- [`hashlib`](https://docs.python.org/3/library/hashlib.html) - Python's standard library SHA-256, used to test the final function.
+- [NumPy documentation](https://numpy.org/doc/stable/) - The fixed-size integer types and array handling used throughout.
